@@ -7,58 +7,236 @@ const shopPhoto =
 const modelPhoto =
   "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7htNxKxut2P1e-Zne6kHpWDFSFgYV3UnkZUqVgoSHgcBB1ITS6vTZLAio7EPr8HzD_vZYhlSeMCqtlZmxDqBAK1XI1zxFtPFMvOXiP7fA9ezKYEeaFTyVIE_5bxSKUfji-6W5q=w1200-h900-k-no";
 
+const copyByLocale = {
+  en: {
+    pageTitle: "Art & Calligraphy Shop in Salalah | DESIGN ARTS",
+    homeLabel: "DESIGN ARTS home",
+    menuOpen: "Open menu",
+    menuClose: "Close menu",
+    collectionNav: "The collection",
+    storyNav: "Our story",
+    visitNav: "Find us",
+    contactNav: "Get in touch",
+    language: "العربية",
+    heroEyebrow: "ART & CALLIGRAPHY IN SALALAH",
+    heroTitleTop: "Art in",
+    heroTitleBottom: "Salalah.",
+    heroDescription:
+      "Discover DESIGN ARTS, an art and calligraphy shop in Salalah, Oman. Find expressive lines, framed works and details worth a closer look.",
+    explore: "Explore the collection",
+    comeVisit: "Come visit us",
+    ratingAria: "Rated 4.8 out of 5",
+    reviewCount: "from 10 Google reviews",
+    heroImageAlt: "DESIGN ARTS storefront with calligraphy signage and framed works in Salalah",
+    heroImageCaption: "A corner of Salalah, a world of art.",
+    stampTop: "ART · CALLIGRAPHY · SALALAH",
+    stampBottom: "A LOVE FOR ART",
+    vertical: "DESIGN ARTS — SALALAH, OMAN",
+    scroll: "SCROLL TO DISCOVER",
+    tickerLabel: "What you'll find",
+    tickerItems: ["ART THAT SPEAKS", "CALLIGRAPHY WITH CHARACTER", "MADE TO BE LIVED WITH", "ROOTED IN SALALAH"],
+    collectionEyebrow: "A FEW THINGS WE LOVE",
+    collectionTitleTop: "Art has a way",
+    collectionTitleMiddle: "of",
+    collectionTitleBottom: "finding you.",
+    collectionIntro: "Step inside our little corner of Salalah. Discover expressive lines, considered details and art that feels like you.",
+    filterLabel: "Filter the collection",
+    filterAll: "All pieces",
+    filterCalligraphy: "Calligraphy",
+    filterFramed: "Framed art",
+    filterObjects: "Art & objects",
+    viewPiece: "View piece",
+    galleryNote: "A visual starting point inspired by the shop. Call or visit DESIGN ARTS to see the current collection.",
+    storyImageAlt: "A small architectural model displayed inside the DESIGN ARTS shop",
+    storyImageTag: "A CLOSER LOOK",
+    storyEyebrow: "OUR LITTLE CORNER",
+    storyTitleTop: "Come for the art.",
+    storyTitleBottom: "Stay for the",
+    storyTitleEm: "feeling.",
+    storyDescription:
+      "DESIGN ARTS is an independent art shop on Al Qawf Street in Salalah. From calligraphy at the door to the framed works within, there’s always something worth taking a closer look at.",
+    directionsLink: "Find your way here",
+    reviewSource: "GOOGLE REVIEW",
+    reviewQuote: "“Art works are very nice.”",
+    reviewRating: "Rated 4.8 by our visitors",
+    visitEyebrow: "YOUR NEXT LITTLE DISCOVERY",
+    visitTitleTop: "We’ll leave",
+    visitTitleBottom: "the light",
+    visitTitleEm: "on.",
+    visitDescription: "Come by, take your time, and find the piece that feels like it was waiting for you.",
+    mapAria: "Open DESIGN ARTS in Google Maps",
+    mapStreet: "AL QAWF ST",
+    mapCta: "OPEN IN MAPS",
+    addressLabel: "COME FIND US",
+    addressStreet: "Al Qawf Street",
+    addressCity: "Salalah, Oman",
+    getDirections: "Get directions",
+    phoneLabel: "DROP US A LINE",
+    phoneNote: "We’d love to hear from you.",
+    hoursLabel: "OPEN THROUGH THE WEEK",
+    weekdays: "Saturday — Thursday",
+    regularHours: "9 am — 10 pm",
+    friday: "Friday",
+    fridayHours: "3 pm — 10 pm",
+    hoursNote: "Hours listed on Google Maps.",
+    footerTaglineTop: "Art with a little soul.",
+    footerTaglineBottom: "Made to feel right at home.",
+    footerMotto: "GOOD ART, GOOD COMPANY.",
+    footerCity: "SALALAH, OMAN",
+    footerEnd: "MADE WITH A LOVE FOR ART",
+    backToTop: "BACK TO TOP",
+    closeImage: "Close image",
+    previousImage: "Previous image",
+    nextImage: "Next image",
+  },
+  ar: {
+    pageTitle: "متجر فنون وخط عربي في صلالة | DESIGN ARTS",
+    homeLabel: "الصفحة الرئيسية — DESIGN ARTS",
+    menuOpen: "فتح القائمة",
+    menuClose: "إغلاق القائمة",
+    collectionNav: "المجموعة",
+    storyNav: "قصتنا",
+    visitNav: "موقعنا",
+    contactNav: "تواصل معنا",
+    language: "English",
+    heroEyebrow: "متجر فنون وخط عربي في صلالة",
+    heroTitleTop: "فنٌّ في",
+    heroTitleBottom: "صلالة.",
+    heroDescription:
+      "اكتشفوا DESIGN ARTS، متجر فنون وخط عربي في صلالة، عُمان. خطوط تعبّر عن نفسها، وأعمال مؤطّرة وتفاصيل تستحق التأمل.",
+    explore: "اكتشفوا المجموعة",
+    comeVisit: "زورونا",
+    ratingAria: "التقييم 4.8 من 5",
+    reviewCount: "من 10 تقييمات على Google",
+    heroImageAlt: "واجهة متجر DESIGN ARTS ولافتة الخط العربي في صلالة",
+    heroImageCaption: "ركن من صلالة، وعالم من الفن.",
+    stampTop: "فن · خط عربي · صلالة",
+    stampBottom: "حبٌّ للفن",
+    vertical: "DESIGN ARTS — صلالة، عُمان",
+    scroll: "اكتشفوا المزيد",
+    tickerLabel: "ما ستجدونه لدينا",
+    tickerItems: ["فن يعبّر عنكم", "خط عربي بروح مميزة", "تفاصيل تعيش معكم", "من قلب صلالة"],
+    collectionEyebrow: "أشياء نحبها",
+    collectionTitleTop: "للفن طريقته",
+    collectionTitleMiddle: "في",
+    collectionTitleBottom: "الوصول إليكم.",
+    collectionIntro: "تفضّلوا إلى ركننا الصغير في صلالة. اكتشفوا خطوطاً معبّرة وتفاصيل مختارة وأعمالاً تشبهكم.",
+    filterLabel: "تصفية المجموعة",
+    filterAll: "كل الأعمال",
+    filterCalligraphy: "الخط العربي",
+    filterFramed: "فن مؤطّر",
+    filterObjects: "فن وأشياء",
+    viewPiece: "شاهدوا العمل",
+    galleryNote: "صور استرشادية مستوحاة من أجواء المتجر. اتصلوا أو زوروا DESIGN ARTS للتعرّف على المجموعة الحالية.",
+    storyImageAlt: "مجسّم معماري صغير معروض داخل متجر DESIGN ARTS",
+    storyImageTag: "نظرة عن قرب",
+    storyEyebrow: "ركننا الصغير",
+    storyTitleTop: "تعالوا من أجل الفن.",
+    storyTitleBottom: "واستمتعوا",
+    storyTitleEm: "بالأجواء.",
+    storyDescription:
+      "DESIGN ARTS متجر فنون مستقل في شارع القوف بصلالة. من الخط العربي على الواجهة إلى الأعمال المؤطّرة في الداخل، ستجدون دائماً ما يستحق نظرة عن قرب.",
+    directionsLink: "اعرفوا طريقكم إلينا",
+    reviewSource: "تقييم على GOOGLE",
+    reviewQuote: "“Art works are very nice.”",
+    reviewRating: "تقييمنا 4.8 من زوارنا",
+    visitEyebrow: "اكتشافكم القادم",
+    visitTitleTop: "نترك",
+    visitTitleBottom: "النور",
+    visitTitleEm: "مضاءً.",
+    visitDescription: "زورونا على مهل، واكتشفوا العمل الذي تشعرون أنه صُمّم لكم.",
+    mapAria: "افتحوا موقع DESIGN ARTS على خرائط Google",
+    mapStreet: "شارع القوف",
+    mapCta: "افتحوا الخرائط",
+    addressLabel: "زورونا",
+    addressStreet: "Al Qawf Street",
+    addressCity: "صلالة، سلطنة عُمان",
+    getDirections: "الاتجاهات",
+    phoneLabel: "تواصلوا معنا",
+    phoneNote: "يسعدنا تواصلكم معنا.",
+    hoursLabel: "أوقات العمل طوال الأسبوع",
+    weekdays: "السبت — الخميس",
+    regularHours: "9 صباحاً — 10 مساءً",
+    friday: "الجمعة",
+    fridayHours: "3 — 10 مساءً",
+    hoursNote: "الأوقات حسب بيانات خرائط Google.",
+    footerTaglineTop: "فنٌّ بروح جميلة.",
+    footerTaglineBottom: "ومكان يشعر بأنه بيتكم.",
+    footerMotto: "فن جميل ورفقة أجمل.",
+    footerCity: "صلالة، عُمان",
+    footerEnd: "بكل حبٍّ للفن",
+    backToTop: "العودة للأعلى",
+    closeImage: "إغلاق الصورة",
+    previousImage: "الصورة السابقة",
+    nextImage: "الصورة التالية",
+  },
+};
+
 const galleryItems = [
   {
     id: 1,
-    category: "Calligraphy",
-    title: "Words with a life of their own",
+    category: { en: "Calligraphy", ar: "الخط العربي" },
+    title: { en: "Words with a life of their own", ar: "كلمات تنبض بالحياة" },
     image: shopPhoto,
-    alt: "The DESIGN ARTS storefront, with its Arabic and English calligraphy sign",
+    alt: {
+      en: "The DESIGN ARTS storefront, with its Arabic and English calligraphy sign",
+      ar: "واجهة DESIGN ARTS مع لافتة الخط العربي والإنجليزي",
+    },
     shape: "tall",
-    year: "SALALAH · 2024",
+    year: { en: "SALALAH · 2024", ar: "صلالة · 2024" },
   },
   {
     id: 2,
-    category: "Art & objects",
-    title: "A study in form",
+    category: { en: "Art & objects", ar: "فن وأشياء" },
+    title: { en: "A study in form", ar: "تأمل في التكوين" },
     image: modelPhoto,
-    alt: "An architectural model displayed inside the DESIGN ARTS shop",
+    alt: {
+      en: "An architectural model displayed inside the DESIGN ARTS shop",
+      ar: "مجسّم معماري معروض داخل متجر DESIGN ARTS",
+    },
     shape: "wide",
-    year: "INSIDE THE SHOP",
+    year: { en: "INSIDE THE SHOP", ar: "داخل المتجر" },
   },
   {
     id: 3,
-    category: "Framed art",
-    title: "Stories, held in a frame",
+    category: { en: "Framed art", ar: "فن مؤطّر" },
+    title: { en: "Stories, held in a frame", ar: "حكايات في إطار" },
     image:
       "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=1100&q=85",
-    alt: "A classic portrait painting in a gallery",
+    alt: {
+      en: "A classic portrait painting in a gallery",
+      ar: "لوحة بورتريه كلاسيكية في معرض فني",
+    },
     shape: "square",
-    year: "ART FOR EVERY DAY",
+    year: { en: "ART FOR EVERY DAY", ar: "فن لكل يوم" },
   },
   {
     id: 4,
-    category: "Art & objects",
-    title: "Color, texture, feeling",
+    category: { en: "Art & objects", ar: "فن وأشياء" },
+    title: { en: "Color, texture, feeling", ar: "لون وملمس وإحساس" },
     image:
       "https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=1100&q=85",
-    alt: "Vibrant abstract artwork on a gallery wall",
+    alt: {
+      en: "Vibrant abstract artwork on a gallery wall",
+      ar: "عمل فني تجريدي بألوان زاهية على جدار معرض",
+    },
     shape: "tall",
-    year: "A CLOSER LOOK",
+    year: { en: "A CLOSER LOOK", ar: "نظرة عن قرب" },
   },
   {
     id: 5,
-    category: "Calligraphy",
-    title: "The beauty of the written line",
+    category: { en: "Calligraphy", ar: "الخط العربي" },
+    title: { en: "The beauty of the written line", ar: "جمال الخطوط المكتوبة" },
     image:
       "https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=1100&q=85",
-    alt: "Expressive contemporary painting with flowing lines",
+    alt: {
+      en: "Expressive contemporary painting with flowing lines",
+      ar: "لوحة معاصرة بخطوط انسيابية تعبّر عن الإحساس",
+    },
     shape: "wide",
-    year: "MADE TO BE LIVED WITH",
+    year: { en: "MADE TO BE LIVED WITH", ar: "تفاصيل تعيش معكم" },
   },
 ];
-
-const filters = ["All pieces", "Calligraphy", "Framed art", "Art & objects"];
 
 function ArrowIcon({ diagonal = false }) {
   return (
@@ -73,29 +251,47 @@ function ArrowIcon({ diagonal = false }) {
   );
 }
 
-function Mark({ light = false }) {
+function Mark({ light = false, isArabic = false }) {
   return (
-    <a className={`brand${light ? " brand--light" : ""}`} href="#home" aria-label="DESIGN ARTS home">
+    <a
+      className={`brand${light ? " brand--light" : ""}`}
+      href={isArabic ? "/ar/#home" : "/#home"}
+      aria-label={copyByLocale[isArabic ? "ar" : "en"].homeLabel}
+    >
       <span className="brand__monogram">D<span>A</span></span>
       <span className="brand__name">DESIGN <b>ARTS</b></span>
     </a>
   );
 }
 
-function App() {
-  const [activeFilter, setActiveFilter] = useState("All pieces");
+function App({ locale }) {
+  const isArabic = locale ? locale === "ar" : window.location.pathname.startsWith("/ar");
+  const copy = copyByLocale[isArabic ? "ar" : "en"];
+  const [activeFilter, setActiveFilter] = useState(copy.filterAll);
   const [selectedItem, setSelectedItem] = useState(null);
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [cursor, setCursor] = useState({ x: -200, y: -200 });
   const heroImageRef = useRef(null);
 
+  const localizedItems = galleryItems.map((item) => ({
+    ...item,
+    category: item.category[isArabic ? "ar" : "en"],
+    title: item.title[isArabic ? "ar" : "en"],
+    alt: item.alt[isArabic ? "ar" : "en"],
+    year: item.year[isArabic ? "ar" : "en"],
+  }));
+  const filters = [copy.filterAll, copy.filterCalligraphy, copy.filterFramed, copy.filterObjects];
   const visibleItems =
-    activeFilter === "All pieces"
-      ? galleryItems
-      : galleryItems.filter((item) => item.category === activeFilter);
+    activeFilter === copy.filterAll
+      ? localizedItems
+      : localizedItems.filter((item) => item.category === activeFilter);
 
   useEffect(() => {
+    document.documentElement.lang = isArabic ? "ar-OM" : "en-OM";
+    document.documentElement.dir = isArabic ? "rtl" : "ltr";
+    document.title = copy.pageTitle;
+
     const revealObserver = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -137,7 +333,7 @@ function App() {
       window.removeEventListener("pointermove", onPointerMove);
       window.removeEventListener("keydown", onKeyDown);
     };
-  }, []);
+  }, [copy.pageTitle, isArabic]);
 
   useEffect(() => {
     document.body.classList.toggle("modal-open", Boolean(selectedItem));
@@ -160,22 +356,25 @@ function App() {
       <div className="grain" aria-hidden="true" />
 
       <header className={`site-header${scrolled ? " site-header--scrolled" : ""}`}>
-        <Mark />
+        <Mark isArabic={isArabic} />
         <button
           className={`menu-toggle${menuOpen ? " menu-toggle--open" : ""}`}
           onClick={() => setMenuOpen((open) => !open)}
           aria-expanded={menuOpen}
-          aria-label={menuOpen ? "Close menu" : "Open menu"}
+          aria-label={menuOpen ? copy.menuClose : copy.menuOpen}
         >
           <span />
           <span />
         </button>
-        <nav className={`main-nav${menuOpen ? " main-nav--open" : ""}`} aria-label="Main navigation">
-          <a href="#collection" onClick={() => setMenuOpen(false)}>The collection</a>
-          <a href="#story" onClick={() => setMenuOpen(false)}>Our story</a>
-          <a href="#visit" onClick={() => setMenuOpen(false)}>Find us</a>
+        <nav className={`main-nav${menuOpen ? " main-nav--open" : ""}`} aria-label={copy.collectionNav}>
+          <a href="#collection" onClick={() => setMenuOpen(false)}>{copy.collectionNav}</a>
+          <a href="#story" onClick={() => setMenuOpen(false)}>{copy.storyNav}</a>
+          <a href="#visit" onClick={() => setMenuOpen(false)}>{copy.visitNav}</a>
           <a className="nav-cta" href="tel:+96893563911">
-            Get in touch <ArrowIcon diagonal />
+            {copy.contactNav} <ArrowIcon diagonal />
+          </a>
+          <a className="nav-language" href={isArabic ? "/" : "/ar/"} lang={isArabic ? "en-OM" : "ar-OM"}>
+            {copy.language}
           </a>
         </nav>
       </header>
@@ -185,29 +384,29 @@ function App() {
           <div className="hero__copy">
             <div className="eyebrow hero__eyebrow">
               <span className="eyebrow__line" />
-              <span>AN ART SHOP IN SALALAH</span>
+              <span>{copy.heroEyebrow}</span>
             </div>
             <h1>
-              Art, with
+              {copy.heroTitleTop}
               <br />
-              a little <em>soul.</em>
+              <em>{copy.heroTitleBottom}</em>
             </h1>
             <p className="hero__description">
-              A meeting place for beautiful things, expressive calligraphy and the stories we choose to live with.
+              {copy.heroDescription}
             </p>
             <div className="hero__actions">
               <a className="button button--primary" href="#collection">
-                Explore the collection <ArrowIcon />
+                {copy.explore} <ArrowIcon />
               </a>
               <a className="text-link" href={mapLink} target="_blank" rel="noreferrer">
-                Come visit us <span className="text-link__arrow">↗</span>
+                {copy.comeVisit} <span className="text-link__arrow">↗</span>
               </a>
             </div>
             <div className="hero__proof">
-              <div className="rating-stars" aria-label="Rated 4.8 out of 5">
+              <div className="rating-stars" aria-label={copy.ratingAria}>
                 ★★★★★
               </div>
-              <span><strong>4.8</strong> from 10 Google reviews</span>
+              <span><strong>4.8</strong> {copy.reviewCount}</span>
             </div>
             <span className="hero__index">01 <i /> 04</span>
           </div>
@@ -218,32 +417,34 @@ function App() {
                 ref={heroImageRef}
                 className="hero__image"
                 src={shopPhoto}
-                alt="DESIGN ARTS storefront with calligraphy signage and framed works"
+                alt={copy.heroImageAlt}
               />
               <div className="hero__image-shade" />
-              <span className="hero__image-caption">A corner of Salalah, a world of art.</span>
+              <span className="hero__image-caption">{copy.heroImageCaption}</span>
             </div>
             <div className="hero__stamp" aria-hidden="true">
-              <span>ART · CALLIGRAPHY · SALALAH</span>
+              <span>{copy.stampTop}</span>
               <b>DA</b>
-              <span>EST. WITH A LOVE FOR ART</span>
+              <span>{copy.stampBottom}</span>
             </div>
-            <div className="hero__vertical">DESIGN ARTS — SALALAH, OMAN</div>
+            <div className="hero__vertical">{copy.vertical}</div>
           </div>
           <a className="scroll-cue" href="#collection">
-            <span>SCROLL TO DISCOVER</span>
+            <span>{copy.scroll}</span>
             <span className="scroll-cue__line" />
           </a>
         </section>
 
-        <section className="ticker" aria-label="What you'll find">
+        <section className="ticker" aria-label={copy.tickerLabel}>
           <div className="ticker__track">
             {[0, 1].map((copy) => (
               <div className="ticker__group" key={copy} aria-hidden={copy === 1}>
-                <span>ART THAT SPEAKS</span><i>✳</i>
-                <span>CALLIGRAPHY WITH CHARACTER</span><i>✳</i>
-                <span>MADE TO BE LIVED WITH</span><i>✳</i>
-                <span>ROOTED IN SALALAH</span><i>✳</i>
+                {copyByLocale[isArabic ? "ar" : "en"].tickerItems.map((item) => (
+                  <React.Fragment key={item}>
+                    <span>{item}</span>
+                    <i>✳</i>
+                  </React.Fragment>
+                ))}
               </div>
             ))}
           </div>
@@ -252,15 +453,13 @@ function App() {
         <section className="collection section-pad" id="collection">
           <div className="section-heading reveal">
             <div>
-              <div className="eyebrow"><span className="eyebrow__line" /> A FEW THINGS WE LOVE</div>
-              <h2>Art has a way<br />of <em>finding you.</em></h2>
+              <div className="eyebrow"><span className="eyebrow__line" /> {copy.collectionEyebrow}</div>
+              <h2>{copy.collectionTitleTop}<br />{copy.collectionTitleMiddle} <em>{copy.collectionTitleBottom}</em></h2>
             </div>
-            <p className="section-heading__aside">
-              Step inside our little corner of Salalah. Discover expressive lines, considered details and art that feels like you.
-            </p>
+            <p className="section-heading__aside">{copy.collectionIntro}</p>
           </div>
 
-          <div className="filter-row reveal" role="group" aria-label="Filter the collection">
+          <div className="filter-row reveal" role="group" aria-label={copy.filterLabel}>
             {filters.map((filter) => (
               <button
                 key={filter}
@@ -281,12 +480,12 @@ function App() {
                 key={item.id}
                 style={{ "--reveal-delay": `${Math.min(index * 70, 280)}ms` }}
                 onClick={() => setSelectedItem(item)}
-                aria-label={`View ${item.title}`}
+                aria-label={`${copy.viewPiece}: ${item.title}`}
               >
                 <span className="gallery-card__image-wrap">
                   <img src={item.image} alt={item.alt} loading="lazy" />
                   <span className="gallery-card__overlay" />
-                  <span className="gallery-card__view">View piece <ArrowIcon diagonal /></span>
+                  <span className="gallery-card__view">{copy.viewPiece} <ArrowIcon diagonal /></span>
                 </span>
                 <span className="gallery-card__meta">
                   <span className="gallery-card__category">{item.category}</span>
@@ -297,31 +496,29 @@ function App() {
             ))}
           </div>
           <p className="gallery-note reveal">
-            A visual starting point inspired by the shop. Call or visit DESIGN ARTS to see the current collection.
+            {copy.galleryNote}
           </p>
         </section>
 
         <section className="story section-pad" id="story">
           <div className="story__image reveal">
-            <img src={modelPhoto} alt="A small architectural model on display inside the shop" loading="lazy" />
-            <span className="story__image-tag">A CLOSER LOOK <i>✳</i></span>
+            <img src={modelPhoto} alt={copy.storyImageAlt} loading="lazy" />
+            <span className="story__image-tag">{copy.storyImageTag} <i>✳</i></span>
           </div>
           <div className="story__copy reveal">
-            <div className="eyebrow"><span className="eyebrow__line" /> OUR LITTLE CORNER</div>
-            <h2>Come for the art.<br />Stay for the <em>feeling.</em></h2>
-            <p>
-              DESIGN ARTS is an independent art shop on Al Qawf Street in Salalah. From calligraphy at the door to the framed works within, there’s always something worth taking a closer look at.
-            </p>
+            <div className="eyebrow"><span className="eyebrow__line" /> {copy.storyEyebrow}</div>
+            <h2>{copy.storyTitleTop}<br />{copy.storyTitleBottom} <em>{copy.storyTitleEm}</em></h2>
+            <p>{copy.storyDescription}</p>
             <a className="text-link text-link--gold" href={mapLink} target="_blank" rel="noreferrer">
-              Find your way here <ArrowIcon diagonal />
+              {copy.directionsLink} <ArrowIcon diagonal />
             </a>
             <div className="review-card">
               <div className="review-card__top">
                 <span className="review-card__stars">★★★★★</span>
-                <span className="review-card__source">GOOGLE REVIEW</span>
+                <span className="review-card__source">{copy.reviewSource}</span>
               </div>
-              <blockquote>“Art works are very nice.”</blockquote>
-              <span className="review-card__rating">Rated 4.8 by our visitors <span>↗</span></span>
+              <blockquote>{copy.reviewQuote}</blockquote>
+              <span className="review-card__rating">{copy.reviewRating} <span>↗</span></span>
             </div>
           </div>
         </section>
@@ -329,43 +526,43 @@ function App() {
         <section className="visit section-pad" id="visit">
           <div className="visit__top reveal">
             <div>
-              <div className="eyebrow"><span className="eyebrow__line" /> YOUR NEXT LITTLE DISCOVERY</div>
-              <h2>We’ll leave<br />the light <em>on.</em></h2>
+              <div className="eyebrow"><span className="eyebrow__line" /> {copy.visitEyebrow}</div>
+              <h2>{copy.visitTitleTop}<br />{copy.visitTitleBottom} <em>{copy.visitTitleEm}</em></h2>
             </div>
-            <p>Come by, take your time, and find the piece that feels like it was waiting for you.</p>
+            <p>{copy.visitDescription}</p>
           </div>
           <div className="visit__details reveal">
             <div className="visit__map">
-              <a href={mapLink} target="_blank" rel="noreferrer" aria-label="Open DESIGN ARTS in Google Maps">
+              <a href={mapLink} target="_blank" rel="noreferrer" aria-label={copy.mapAria}>
                 <div className="map-art">
                   <span className="map-art__grid" />
                   <span className="map-art__route map-art__route--one" />
                   <span className="map-art__route map-art__route--two" />
                   <span className="map-art__water" />
                   <span className="map-art__pin"><span>DA</span></span>
-                  <span className="map-art__label">AL QAWF ST</span>
-                  <span className="map-art__map-cta">OPEN IN MAPS <ArrowIcon diagonal /></span>
+                  <span className="map-art__label">{copy.mapStreet}</span>
+                  <span className="map-art__map-cta">{copy.mapCta} <ArrowIcon diagonal /></span>
                 </div>
               </a>
             </div>
             <div className="visit__info">
               <div className="visit__info-block">
-                <span className="visit__label">COME FIND US</span>
-                <p>Al Qawf Street<br />Salalah, Oman</p>
+                <span className="visit__label">{copy.addressLabel}</span>
+                <p>{copy.addressStreet}<br />{copy.addressCity}</p>
                 <a className="text-link text-link--gold" href={mapLink} target="_blank" rel="noreferrer">
-                  Get directions <ArrowIcon diagonal />
+                  {copy.getDirections} <ArrowIcon diagonal />
                 </a>
               </div>
               <div className="visit__info-block">
-                <span className="visit__label">DROP US A LINE</span>
-                <a className="visit__phone" href="tel:+96893563911">+968 9356 3911</a>
-                <span className="visit__subtext">We’d love to hear from you.</span>
+                <span className="visit__label">{copy.phoneLabel}</span>
+                <a className="visit__phone" dir="ltr" href="tel:+96893563911">+968 9356 3911</a>
+                <span className="visit__subtext">{copy.phoneNote}</span>
               </div>
               <div className="visit__info-block visit__hours">
-                <span className="visit__label">OPEN THROUGH THE WEEK</span>
-                <div><span>Saturday — Thursday</span><span>9 am — 10 pm</span></div>
-                <div><span>Friday</span><span>3 pm — 10 pm</span></div>
-                <span className="visit__subtext">Hours listed on Google Maps.</span>
+                <span className="visit__label">{copy.hoursLabel}</span>
+                <div><span>{copy.weekdays}</span><span dir="ltr">{copy.regularHours}</span></div>
+                <div><span>{copy.friday}</span><span dir="ltr">{copy.fridayHours}</span></div>
+                <span className="visit__subtext">{copy.hoursNote}</span>
               </div>
             </div>
           </div>
@@ -375,18 +572,18 @@ function App() {
       <footer className="footer">
         <div className="footer__main">
           <div>
-            <Mark light />
-            <p>Art with a little soul.<br />Made to feel right at home.</p>
+            <Mark light isArabic={isArabic} />
+            <p>{copy.footerTaglineTop}<br />{copy.footerTaglineBottom}</p>
           </div>
           <div className="footer__right">
-            <span>GOOD ART, GOOD COMPANY.</span>
-            <a href={mapLink} target="_blank" rel="noreferrer">SALALAH, OMAN <ArrowIcon diagonal /></a>
+            <span>{copy.footerMotto}</span>
+            <a href={mapLink} target="_blank" rel="noreferrer">{copy.footerCity} <ArrowIcon diagonal /></a>
           </div>
         </div>
         <div className="footer__bottom">
           <span>© {new Date().getFullYear()} DESIGN ARTS</span>
-          <span>MADE WITH A LOVE FOR ART <i>✳</i></span>
-          <a href="#home">BACK TO TOP ↑</a>
+          <span>{copy.footerEnd} <i>✳</i></span>
+          <a href={isArabic ? "/ar/#home" : "/#home"}>{copy.backToTop} ↑</a>
         </div>
       </footer>
 
@@ -398,11 +595,11 @@ function App() {
           aria-label={selectedItem.title}
           onClick={() => setSelectedItem(null)}
         >
-          <button className="lightbox__close" onClick={() => setSelectedItem(null)} aria-label="Close image">×</button>
+          <button className="lightbox__close" onClick={() => setSelectedItem(null)} aria-label={copy.closeImage}>×</button>
           <button
             className="lightbox__arrow lightbox__arrow--prev"
             onClick={(event) => { event.stopPropagation(); openNextItem(-1); }}
-            aria-label="Previous image"
+            aria-label={copy.previousImage}
           >←</button>
           <figure className="lightbox__figure" onClick={(event) => event.stopPropagation()}>
             <img src={selectedItem.image} alt={selectedItem.alt} />
@@ -414,7 +611,7 @@ function App() {
           <button
             className="lightbox__arrow lightbox__arrow--next"
             onClick={(event) => { event.stopPropagation(); openNextItem(1); }}
-            aria-label="Next image"
+            aria-label={copy.nextImage}
           >→</button>
         </div>
       )}

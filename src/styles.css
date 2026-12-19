@@ -1715,3 +1715,108 @@ button:hover .arrow-icon--diagonal {
     display: none;
   }
 }
+
+html[lang^="ar"],
+html[lang^="ar"] body,
+html[lang^="ar"] button,
+html[lang^="ar"] a {
+  font-family: "Noto Sans Arabic", "DM Sans", sans-serif;
+}
+
+html[lang^="ar"] h1,
+html[lang^="ar"] h2,
+html[lang^="ar"] .gallery-card__title,
+html[lang^="ar"] .review-card blockquote,
+html[lang^="ar"] .visit__info-block p,
+html[lang^="ar"] .visit__phone,
+html[lang^="ar"] .ticker__group {
+  font-family: "Noto Sans Arabic", sans-serif;
+  letter-spacing: 0;
+  line-height: 1.65;
+}
+
+html[lang^="ar"] .hero h1 {
+  font-size: clamp(58px, 6vw, 84px);
+}
+
+html[lang^="ar"] .eyebrow,
+html[lang^="ar"] .main-nav,
+html[lang^="ar"] .hero__stamp,
+html[lang^="ar"] .hero__vertical,
+html[lang^="ar"] .scroll-cue,
+html[lang^="ar"] .filter-chip,
+html[lang^="ar"] .filter-row__count,
+html[lang^="ar"] .gallery-card__category,
+html[lang^="ar"] .gallery-card__year,
+html[lang^="ar"] .visit__label,
+html[lang^="ar"] .visit__subtext,
+html[lang^="ar"] .map-art__label,
+html[lang^="ar"] .map-art__map-cta,
+html[lang^="ar"] .footer__right,
+html[lang^="ar"] .footer__bottom,
+html[lang^="ar"] .review-card__source,
+html[lang^="ar"] .review-card__rating {
+  letter-spacing: 0;
+}
+
+html[dir="rtl"] .main-nav > a:not(.nav-cta)::after {
+  transform-origin: right;
+}
+
+html[dir="rtl"] .hero__stamp {
+  right: -46px;
+  left: auto;
+}
+
+html[dir="rtl"] .hero__vertical {
+  right: auto;
+  left: 0;
+}
+
+html[dir="rtl"] .hero__index {
+  right: auto;
+  left: 10%;
+}
+
+html[dir="rtl"] .hero__image-caption {
+  right: auto;
+  left: 27px;
+}
+
+html[dir="rtl"] .scroll-cue {
+  right: 7.1%;
+  left: auto;
+}
+
+html[dir="rtl"] .filter-row__count {
+  margin-right: auto;
+  margin-left: 0;
+}
+
+html[dir="rtl"] .map-art__map-cta {
+  right: auto;
+  left: 18px;
+}
+
+html[dir="rtl"] .map-art__label {
+  right: 57%;
+  left: auto;
+}
+
+html[dir="rtl"] .lightbox__figure figcaption {
+  direction: rtl;
+}
+
+@media (max-width: 760px) {
+  html[dir="rtl"] .hero__stamp {
+    right: -34px;
+  }
+
+  html[dir="rtl"] .hero__index {
+    left: 9%;
+  }
+
+  html[dir="rtl"] .scroll-cue {
+    right: 7%;
+  }
+}

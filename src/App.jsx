@@ -258,7 +258,9 @@ function Mark({ light = false, isArabic = false }) {
       href={isArabic ? "/ar/#home" : "/#home"}
       aria-label={copyByLocale[isArabic ? "ar" : "en"].homeLabel}
     >
-      <span className="brand__monogram">D<span>A</span></span>
+      <span className="brand__logo">
+        <img src="/design-arts-logo.jpg" alt="" />
+      </span>
       <span className="brand__name">DESIGN <b>ARTS</b></span>
     </a>
   );

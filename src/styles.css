@@ -113,22 +113,22 @@ a:focus-visible {
   gap: 12px;
 }
 
-.brand__monogram {
+.brand__logo {
   display: grid;
-  width: 37px;
-  height: 37px;
+  width: 58px;
+  height: 58px;
   place-items: center;
   border: 1px solid rgba(201, 157, 104, 0.7);
   border-radius: 50%;
-  color: var(--gold);
-  font-family: "Playfair Display", serif;
-  font-size: 15px;
-  letter-spacing: -3px;
-  padding-right: 3px;
+  overflow: hidden;
+  background: #fff;
 }
 
-.brand__monogram span {
-  color: var(--paper);
+.brand__logo img {
+  display: block;
+  width: 70%;
+  height: 70%;
+  object-fit: contain;
 }
 
 .brand__name {

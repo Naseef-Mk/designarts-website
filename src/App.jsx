@@ -10,20 +10,22 @@ const modelPhoto =
 
 const copyByLocale = {
   en: {
-    pageTitle: "Art & Calligraphy Shop in Salalah | DESIGN ARTS",
+    pageTitle: "Art Shop in Salalah, Oman | DESIGN ARTS",
     homeLabel: "DESIGN ARTS home",
+    navigationLabel: "Main navigation",
     menuOpen: "Open menu",
     menuClose: "Close menu",
     collectionNav: "The collection",
+    servicesNav: "What we do",
     storyNav: "Our story",
     visitNav: "Find us",
     contactNav: "Get in touch",
     language: "العربية",
-    heroEyebrow: "ART & CALLIGRAPHY IN SALALAH",
-    heroTitleTop: "Art in",
-    heroTitleBottom: "Salalah.",
+    heroEyebrow: "ART & CALLIGRAPHY SHOP · SALALAH",
+    heroTitleTop: "Art & calligraphy",
+    heroTitleBottom: "in Salalah.",
     heroDescription:
-      "Discover DESIGN ARTS, an art and calligraphy shop in Salalah, Oman. Find expressive lines, framed works and details worth a closer look.",
+      "Visit DESIGN ARTS on Al Qawf Street in Salalah, Oman. Explore Arabic calligraphy, portrait drawings, canvas and framed art, murals, and creative school projects.",
     explore: "Explore the collection",
     comeVisit: "Come visit us",
     ratingAria: "Rated 4.8 out of 5",
@@ -40,7 +42,7 @@ const copyByLocale = {
     collectionTitleTop: "Art has a way",
     collectionTitleMiddle: "of",
     collectionTitleBottom: "finding you.",
-    collectionIntro: "Step inside our little corner of Salalah. Discover expressive lines, considered details and art that feels like you.",
+    collectionIntro: "Explore original pencil and color drawings, canvas paintings, Arabic calligraphy, framed art, murals, and three-dimensional models from our Salalah collection.",
     filterLabel: "Filter the collection",
     filterAll: "All pieces",
     galleryCategories: {
@@ -57,6 +59,57 @@ const copyByLocale = {
     artworkLabel: "Artwork",
     viewPiece: "View piece",
     galleryNote: "A selection of original artwork from the DESIGN ARTS archive. Call or visit us to discover the current collection.",
+    servicesEyebrow: "ART SERVICES IN SALALAH",
+    servicesTitleTop: "Art, made personal.",
+    servicesTitleBottom: "From paper to walls.",
+    servicesIntro: "Browse original artwork at our Salalah shop, or contact DESIGN ARTS about calligraphy, portraits, murals, framed pieces, and school projects.",
+    services: [
+      {
+        title: "Art and calligraphy shop",
+        description: "Visit us on Al Qawf Street to browse original artwork and Arabic calligraphy. Call to ask what is currently available.",
+      },
+      {
+        title: "Arabic calligraphy and lettering",
+        description: "Explore Arabic calligraphy and custom lettering. Contact the shop to discuss your idea and current availability.",
+      },
+      {
+        title: "Portrait drawings",
+        description: "Browse pencil and color portraits, and ask DESIGN ARTS about commissioning a portrait in Salalah.",
+      },
+      {
+        title: "Canvas and framed art",
+        description: "Discover canvas paintings and framed artwork in the collection. Visit or call to ask about available pieces.",
+      },
+      {
+        title: "Murals and wall painting",
+        description: "See examples of hand-painted wall art and murals. Contact us in Salalah to discuss a wall project.",
+      },
+      {
+        title: "School projects and 3D models",
+        description: "Explore creative school projects and three-dimensional models from the portfolio. Call to discuss a project.",
+      },
+    ],
+    serviceEnquire: "Ask about a project",
+    faqEyebrow: "GOOD TO KNOW",
+    faqTitle: "A few quick answers.",
+    faqs: [
+      {
+        question: "What can I find at DESIGN ARTS?",
+        answer: "DESIGN ARTS is an art and calligraphy shop in Salalah offering original artwork, Arabic calligraphy, portrait commissions, canvas and framed art, murals, and school projects including 3D models.",
+      },
+      {
+        question: "Where is the shop?",
+        answer: "Find DESIGN ARTS on Al Qawf Street in Salalah, Oman. Open the location in Google Maps for directions.",
+      },
+      {
+        question: "Can I ask about a custom artwork or project?",
+        answer: "Yes. Call +968 9356 3911 to discuss Arabic calligraphy, a portrait, a mural, or a school project and check availability.",
+      },
+      {
+        question: "When is DESIGN ARTS open?",
+        answer: "The listed hours are Saturday to Thursday, 9 am to 10 pm, and Friday, 3 pm to 10 pm. Please check Google Maps or call before travelling in case hours change.",
+      },
+    ],
     storyImageAlt: "A small architectural model displayed inside the DESIGN ARTS shop",
     storyImageTag: "A CLOSER LOOK",
     storyEyebrow: "OUR LITTLE CORNER",
@@ -100,20 +153,22 @@ const copyByLocale = {
     nextImage: "Next image",
   },
   ar: {
-    pageTitle: "متجر فنون وخط عربي في صلالة | DESIGN ARTS",
+    pageTitle: "متجر فنون وخط عربي في صلالة، عُمان | DESIGN ARTS",
     homeLabel: "الصفحة الرئيسية — DESIGN ARTS",
+    navigationLabel: "التنقل الرئيسي",
     menuOpen: "فتح القائمة",
     menuClose: "إغلاق القائمة",
     collectionNav: "المجموعة",
+    servicesNav: "خدماتنا",
     storyNav: "قصتنا",
     visitNav: "موقعنا",
     contactNav: "تواصل معنا",
     language: "English",
-    heroEyebrow: "متجر فنون وخط عربي في صلالة",
-    heroTitleTop: "فنٌّ في",
-    heroTitleBottom: "صلالة.",
+    heroEyebrow: "متجر فنون وخط عربي · صلالة",
+    heroTitleTop: "فنٌّ وخطٌّ عربي",
+    heroTitleBottom: "في صلالة.",
     heroDescription:
-      "اكتشفوا DESIGN ARTS، متجر فنون وخط عربي في صلالة، عُمان. خطوط تعبّر عن نفسها، وأعمال مؤطّرة وتفاصيل تستحق التأمل.",
+      "زوروا DESIGN ARTS في شارع القوف بصلالة، عُمان. اكتشفوا الخط العربي ورسومات البورتريه واللوحات القماشية والمؤطّرة والجداريات والمشاريع المدرسية الإبداعية.",
     explore: "اكتشفوا المجموعة",
     comeVisit: "زورونا",
     ratingAria: "التقييم 4.8 من 5",
@@ -130,7 +185,7 @@ const copyByLocale = {
     collectionTitleTop: "للفن طريقته",
     collectionTitleMiddle: "في",
     collectionTitleBottom: "الوصول إليكم.",
-    collectionIntro: "تفضّلوا إلى ركننا الصغير في صلالة. اكتشفوا خطوطاً معبّرة وتفاصيل مختارة وأعمالاً تشبهكم.",
+    collectionIntro: "اكتشفوا رسومات بالقلم والألوان ولوحات قماشية وخطاً عربياً وأعمالاً مؤطّرة وجداريات ومجسّمات ضمن مجموعتنا في صلالة.",
     filterLabel: "تصفية المجموعة",
     filterAll: "كل الأعمال",
     galleryCategories: {
@@ -147,6 +202,57 @@ const copyByLocale = {
     artworkLabel: "عمل فني",
     viewPiece: "شاهدوا العمل",
     galleryNote: "مجموعة مختارة من الأعمال الفنية الأصلية من أرشيف DESIGN ARTS. اتصلوا بنا أو زورونا للتعرّف على الأعمال المتاحة حالياً.",
+    servicesEyebrow: "خدمات فنية في صلالة",
+    servicesTitleTop: "فنٌّ يعبّر عنكم.",
+    servicesTitleBottom: "من الورق إلى الجدران.",
+    servicesIntro: "تصفّحوا أعمالنا الفنية في متجرنا بصلالة، أو تواصلوا مع DESIGN ARTS للاستفسار عن الخط العربي والبورتريه والجداريات والأعمال المؤطّرة والمشاريع المدرسية.",
+    services: [
+      {
+        title: "متجر فنون وخط عربي",
+        description: "زورونا في شارع القوف لتصفّح الأعمال الفنية الأصلية والخط العربي. اتصلوا بنا لمعرفة القطع المتاحة حالياً.",
+      },
+      {
+        title: "الخط العربي والكتابة حسب الطلب",
+        description: "اكتشفوا أعمال الخط العربي والكتابة حسب الطلب. تواصلوا معنا لمناقشة فكرتكم ومعرفة إمكانية تنفيذها.",
+      },
+      {
+        title: "رسومات البورتريه",
+        description: "تصفّحوا رسومات البورتريه بالقلم والألوان، واستفسروا عن إمكانية طلب رسم خاص في صلالة.",
+      },
+      {
+        title: "لوحات قماشية وأعمال مؤطّرة",
+        description: "اكتشفوا اللوحات القماشية والأعمال الفنية المؤطّرة. زورونا أو اتصلوا بنا للاستفسار عن المتاح.",
+      },
+      {
+        title: "جداريات ورسم على الجدران",
+        description: "شاهدوا نماذج من فن الجدران والجداريات اليدوية. تواصلوا معنا لمناقشة مشروعكم في صلالة.",
+      },
+      {
+        title: "مشاريع مدرسية ومجسّمات",
+        description: "اكتشفوا المشاريع المدرسية الإبداعية والمجسّمات ثلاثية الأبعاد في معرضنا. اتصلوا بنا لمناقشة المشروع.",
+      },
+    ],
+    serviceEnquire: "استفسروا عن مشروع",
+    faqEyebrow: "معلومات تهمّكم",
+    faqTitle: "إجابات سريعة.",
+    faqs: [
+      {
+        question: "ما الأعمال والخدمات التي يقدمها DESIGN ARTS؟",
+        answer: "DESIGN ARTS متجر فنون وخط عربي في صلالة، يضم أعمالاً فنية أصلية وخطاً عربياً ورسومات بورتريه حسب الطلب ولوحات قماشية ومؤطّرة وجداريات ومشاريع مدرسية تشمل المجسّمات.",
+      },
+      {
+        question: "أين يقع المتجر؟",
+        answer: "يقع DESIGN ARTS في شارع القوف بصلالة، سلطنة عُمان. افتحوا موقعنا على خرائط Google للحصول على الاتجاهات.",
+      },
+      {
+        question: "هل يمكنني الاستفسار عن عمل فني أو مشروع خاص؟",
+        answer: "نعم، اتصلوا على +968 9356 3911 للاستفسار عن الخط العربي أو رسم البورتريه أو الجدارية أو المشروع المدرسي ومعرفة إمكانية التنفيذ.",
+      },
+      {
+        question: "ما أوقات عمل DESIGN ARTS؟",
+        answer: "الأوقات المدرجة هي من السبت إلى الخميس، من 9 صباحاً حتى 10 مساءً، ويوم الجمعة من 3 حتى 10 مساءً. يرجى التحقق من خرائط Google أو الاتصال قبل الزيارة لاحتمال تغيّر الأوقات.",
+      },
+    ],
     storyImageAlt: "مجسّم معماري صغير معروض داخل متجر DESIGN ARTS",
     storyImageTag: "نظرة عن قرب",
     storyEyebrow: "ركننا الصغير",
@@ -327,8 +433,9 @@ function App({ locale }) {
           <span />
           <span />
         </button>
-        <nav className={`main-nav${menuOpen ? " main-nav--open" : ""}`} aria-label={copy.collectionNav}>
+        <nav className={`main-nav${menuOpen ? " main-nav--open" : ""}`} aria-label={copy.navigationLabel}>
           <a href="#collection" onClick={() => setMenuOpen(false)}>{copy.collectionNav}</a>
+          <a href="#services" onClick={() => setMenuOpen(false)}>{copy.servicesNav}</a>
           <a href="#story" onClick={() => setMenuOpen(false)}>{copy.storyNav}</a>
           <a href="#visit" onClick={() => setMenuOpen(false)}>{copy.visitNav}</a>
           <a className="nav-cta" href="tel:+96893563911">
@@ -470,6 +577,28 @@ function App({ locale }) {
           </p>
         </section>
 
+        <section className="services section-pad" id="services">
+          <div className="section-heading reveal">
+            <div>
+              <div className="eyebrow"><span className="eyebrow__line" /> {copy.servicesEyebrow}</div>
+              <h2>{copy.servicesTitleTop}<br /><em>{copy.servicesTitleBottom}</em></h2>
+            </div>
+            <p className="section-heading__aside">{copy.servicesIntro}</p>
+          </div>
+          <div className="services-grid">
+            {copy.services.map((service, index) => (
+              <article className="service-card reveal" key={service.title}>
+                <span className="service-card__index">{String(index + 1).padStart(2, "0")}</span>
+                <h3>{service.title}</h3>
+                <p>{service.description}</p>
+                <a className="text-link text-link--gold" href="tel:+96893563911">
+                  {copy.serviceEnquire} <ArrowIcon diagonal />
+                </a>
+              </article>
+            ))}
+          </div>
+        </section>
+
         <section className="story section-pad" id="story">
           <div className="story__image reveal">
             <img src={modelPhoto} alt={copy.storyImageAlt} loading="lazy" />
@@ -490,6 +619,21 @@ function App({ locale }) {
               <blockquote>{copy.reviewQuote}</blockquote>
               <span className="review-card__rating">{copy.reviewRating} <span>↗</span></span>
             </div>
+          </div>
+        </section>
+
+        <section className="faq section-pad" aria-labelledby="faq-title">
+          <div className="faq__heading reveal">
+            <div className="eyebrow"><span className="eyebrow__line" /> {copy.faqEyebrow}</div>
+            <h2 id="faq-title">{copy.faqTitle}</h2>
+          </div>
+          <div className="faq__list">
+            {copy.faqs.map((faq) => (
+              <details className="faq__item reveal" key={faq.question}>
+                <summary>{faq.question}<span aria-hidden="true">+</span></summary>
+                <p>{faq.answer}</p>
+              </details>
+            ))}
           </div>
         </section>
 

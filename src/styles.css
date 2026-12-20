@@ -721,6 +721,65 @@ button:hover .arrow-icon--diagonal {
   line-height: 1.8;
 }
 
+.services {
+  padding-top: 96px;
+  padding-bottom: 112px;
+  border-top: 1px solid var(--line);
+}
+
+.services .section-heading {
+  margin-bottom: 43px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.service-card {
+  display: flex;
+  min-height: 245px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 25px 24px 23px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.012);
+  transition: background 0.3s ease;
+}
+
+.service-card:hover {
+  background: rgba(201, 157, 104, 0.045);
+}
+
+.service-card__index {
+  color: var(--gold);
+  font-size: 9px;
+  letter-spacing: 0.14em;
+}
+
+.service-card h3 {
+  margin: 22px 0 10px;
+  color: #e8e2d8;
+  font-family: "Playfair Display", serif;
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.service-card p {
+  margin: 0 0 19px;
+  color: #929087;
+  font-size: 10px;
+  line-height: 1.9;
+}
+
+.service-card .text-link {
+  margin-top: auto;
+  font-size: 9px;
+}
+
 .story {
   display: grid;
   grid-template-columns: 1fr 0.8fr;
@@ -836,6 +895,68 @@ button:hover .arrow-icon--diagonal {
 .review-card__rating span {
   padding-left: 3px;
   color: var(--gold);
+}
+
+.faq {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 65px;
+  padding-top: 82px;
+  padding-bottom: 95px;
+  border-top: 1px solid var(--line);
+}
+
+.faq__heading h2 {
+  margin: 24px 0 0;
+  color: #e8e2d8;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(38px, 4.5vw, 58px);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.faq__list {
+  border-top: 1px solid var(--line);
+}
+
+.faq__item {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq__item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 19px 0;
+  color: #ded8ce;
+  cursor: pointer;
+  font-size: 11px;
+  line-height: 1.7;
+  list-style: none;
+}
+
+.faq__item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq__item summary span {
+  flex: 0 0 auto;
+  color: var(--gold);
+  font-size: 20px;
+  transition: transform 0.25s ease;
+}
+
+.faq__item[open] summary span {
+  transform: rotate(45deg);
+}
+
+.faq__item p {
+  max-width: 600px;
+  margin: -2px 32px 19px 0;
+  color: #929087;
+  font-size: 10px;
+  line-height: 1.9;
 }
 
 .visit {
@@ -1275,8 +1396,16 @@ button:hover .arrow-icon--diagonal {
     padding-left: 8%;
   }
 
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .story {
     gap: 65px;
+  }
+
+  .faq {
+    gap: 40px;
   }
 
   .story__image {
@@ -1498,6 +1627,24 @@ button:hover .arrow-icon--diagonal {
     margin-top: 26px;
   }
 
+  .services {
+    padding-top: 72px;
+    padding-bottom: 78px;
+  }
+
+  .services .section-heading {
+    margin-bottom: 30px;
+  }
+
+  .service-card {
+    min-height: 230px;
+    padding: 20px 17px;
+  }
+
+  .service-card h3 {
+    font-size: 17px;
+  }
+
   .story {
     grid-template-columns: 1fr;
     gap: 44px;
@@ -1519,6 +1666,17 @@ button:hover .arrow-icon--diagonal {
 
   .review-card {
     margin-top: 38px;
+  }
+
+  .faq {
+    grid-template-columns: 1fr;
+    gap: 26px;
+    padding-top: 65px;
+    padding-bottom: 70px;
+  }
+
+  .faq__heading h2 {
+    font-size: clamp(38px, 9vw, 52px);
   }
 
   .visit {
@@ -1559,6 +1717,10 @@ button:hover .arrow-icon--diagonal {
     font-size: 9px;
   }
 
+  .hero h1 {
+    font-size: clamp(56px, 14vw, 64px);
+  }
+
   .hero {
     padding-right: 6%;
     padding-left: 6%;
@@ -1596,6 +1758,15 @@ button:hover .arrow-icon--diagonal {
 
   .gallery-card__title {
     font-size: 11px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    min-height: 205px;
+    padding: 21px;
   }
 
   .visit__info {

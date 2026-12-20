@@ -714,6 +714,39 @@ button:hover .arrow-icon--diagonal {
   font-size: 14px;
 }
 
+.gallery-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 52px;
+}
+
+.gallery-more__button {
+  display: inline-flex;
+  min-height: 47px;
+  align-items: center;
+  gap: 16px;
+  padding: 0 20px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: #ddd8cf;
+  cursor: pointer;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  transition: border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.gallery-more__button span {
+  color: var(--gold);
+  font-size: 17px;
+  line-height: 1;
+}
+
+.gallery-more__button:hover {
+  transform: translateY(-2px);
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
 .gallery-note {
   margin: 32px 0 0;
   color: #77746d;

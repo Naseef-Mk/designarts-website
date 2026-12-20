@@ -7,6 +7,7 @@ const shopPhoto =
   "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4FzE76xcfiX4IXJmreIsc-jPYz3NxE1varPRBox8ws7PgeCCLdlpJgEWOjISo3QG7w_ejc5omZoSAJW2fqCBy2RhQiFfOB9B4i_R3jkbutKs7UX1SGOqMv3SzjAjS_Ehvl8p_f=w1200-h1600-k-no";
 const modelPhoto =
   "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7htNxKxut2P1e-Zne6kHpWDFSFgYV3UnkZUqVgoSHgcBB1ITS6vTZLAio7EPr8HzD_vZYhlSeMCqtlZmxDqBAK1XI1zxFtPFMvOXiP7fA9ezKYEeaFTyVIE_5bxSKUfji-6W5q=w1200-h900-k-no";
+const GALLERY_PAGE_SIZE = 9;
 
 const copyByLocale = {
   en: {
@@ -58,6 +59,7 @@ const copyByLocale = {
     },
     artworkLabel: "Artwork",
     viewPiece: "View piece",
+    showMore: "Show more works",
     galleryNote: "A selection of original artwork from the DESIGN ARTS archive. Call or visit us to discover the current collection.",
     servicesEyebrow: "ART SERVICES IN SALALAH",
     servicesTitleTop: "Art, made personal.",
@@ -201,6 +203,7 @@ const copyByLocale = {
     },
     artworkLabel: "عمل فني",
     viewPiece: "شاهدوا العمل",
+    showMore: "عرض المزيد من الأعمال",
     galleryNote: "مجموعة مختارة من الأعمال الفنية الأصلية من أرشيف DESIGN ARTS. اتصلوا بنا أو زورونا للتعرّف على الأعمال المتاحة حالياً.",
     servicesEyebrow: "خدمات فنية في صلالة",
     servicesTitleTop: "فنٌّ يعبّر عنكم.",
@@ -329,6 +332,7 @@ function App({ locale }) {
   const isArabic = locale ? locale === "ar" : window.location.pathname.startsWith("/ar");
   const copy = copyByLocale[isArabic ? "ar" : "en"];
   const [activeFilter, setActiveFilter] = useState(copy.filterAll);
+  const [visibleLimit, setVisibleLimit] = useState(GALLERY_PAGE_SIZE);
   const [selectedItem, setSelectedItem] = useState(null);
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -344,34 +348,24 @@ function App({ locale }) {
       : `${copy.galleryCategories[item.category]} from the DESIGN ARTS collection, artwork ${item.id}.`,
   }));
   const filters = [copy.filterAll, ...Object.values(copy.galleryCategories)];
+  const filteredItems = activeFilter === copy.filterAll
+    ? localizedItems
+    : localizedItems.filter((item) => item.category === activeFilter);
+  const visibleItems = filteredItems.slice(0, visibleLimit);
   const galleryGroups = Object.entries(copy.galleryCategories)
     .filter(([, category]) => activeFilter === copy.filterAll || category === activeFilter)
     .map(([categoryId, title]) => ({
       categoryId,
       title,
-      items: localizedItems.filter((item) => item.category === title),
+      items: visibleItems.filter((item) => item.category === title),
+      totalCount: filteredItems.filter((item) => item.category === title).length,
     }))
     .filter((group) => group.items.length > 0);
-  const visibleItems = galleryGroups.flatMap((group) => group.items);
 
   useEffect(() => {
     document.documentElement.lang = isArabic ? "ar-OM" : "en-OM";
     document.documentElement.dir = isArabic ? "rtl" : "ltr";
     document.title = copy.pageTitle;
-
-    const revealObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            revealObserver.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.12 },
-    );
-
-    document.querySelectorAll(".reveal").forEach((element) => revealObserver.observe(element));
 
     const onScroll = () => {
       setScrolled(window.scrollY > 24);
@@ -395,7 +389,6 @@ function App({ locale }) {
     window.addEventListener("keydown", onKeyDown);
 
     return () => {
-      revealObserver.disconnect();
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("pointermove", onPointerMove);
       window.removeEventListener("keydown", onKeyDown);
@@ -403,14 +396,34 @@ function App({ locale }) {
   }, [copy.pageTitle, isArabic]);
 
   useEffect(() => {
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 },
+    );
+
+    document.querySelectorAll(".reveal:not(.is-visible)").forEach((element) => {
+      revealObserver.observe(element);
+    });
+
+    return () => revealObserver.disconnect();
+  }, [activeFilter, visibleLimit]);
+
+  useEffect(() => {
     document.body.classList.toggle("modal-open", Boolean(selectedItem));
     return () => document.body.classList.remove("modal-open");
   }, [selectedItem]);
 
   const openNextItem = (direction) => {
-    const currentIndex = visibleItems.findIndex((item) => item.id === selectedItem?.id);
-    const nextIndex = (currentIndex + direction + visibleItems.length) % visibleItems.length;
-    setSelectedItem(visibleItems[nextIndex]);
+    const currentIndex = filteredItems.findIndex((item) => item.id === selectedItem?.id);
+    const nextIndex = (currentIndex + direction + filteredItems.length) % filteredItems.length;
+    setSelectedItem(filteredItems[nextIndex]);
   };
 
   return (
@@ -532,14 +545,19 @@ function App({ locale }) {
               <button
                 key={filter}
                 className={`filter-chip${activeFilter === filter ? " filter-chip--active" : ""}`}
-                onClick={() => setActiveFilter(filter)}
+                onClick={() => {
+                  if (activeFilter !== filter) {
+                    setActiveFilter(filter);
+                    setVisibleLimit(GALLERY_PAGE_SIZE);
+                  }
+                }}
                 aria-pressed={activeFilter === filter}
               >
                 {filter}
               </button>
             ))}
             <span className="filter-row__count">
-              {visibleItems.length.toString().padStart(3, "0")} / {portfolio.length.toString().padStart(3, "0")}
+              {visibleItems.length.toString().padStart(3, "0")} / {filteredItems.length.toString().padStart(3, "0")}
             </span>
           </div>
 
@@ -547,7 +565,7 @@ function App({ locale }) {
             <section className="gallery-group" key={group.categoryId} aria-label={group.title}>
               <div className="gallery-group__heading">
                 <h3>{group.title}</h3>
-                <span>{group.items.length.toString().padStart(2, "0")}</span>
+                <span>{group.totalCount.toString().padStart(2, "0")}</span>
               </div>
               <div className="gallery-grid">
                 {group.items.map((item, index) => (
@@ -572,6 +590,19 @@ function App({ locale }) {
               </div>
             </section>
           ))}
+          {visibleItems.length < filteredItems.length && (
+            <div className="gallery-more reveal">
+              <button
+                className="gallery-more__button"
+                onClick={() => setVisibleLimit((currentLimit) => (
+                  Math.min(currentLimit + GALLERY_PAGE_SIZE, filteredItems.length)
+                ))}
+              >
+                {copy.showMore}
+                <span aria-hidden="true">+</span>
+              </button>
+            </div>
+          )}
           <p className="gallery-note reveal">
             {copy.galleryNote}
           </p>

@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
+import portfolio from "./data/portfolio.json";
 
 const mapLink =
   "https://www.google.com/maps/place/DESIGN+ARTS/@17.0178405,54.1067859,17z/data=!4m6!3m5!1s0x3dd3dfe9dd898d31:0xb2395d56cbd8e3a9!8m2!3d17.0178405!4d54.1067859!16s%2Fg%2F11f3vgd2m7";
@@ -42,11 +43,20 @@ const copyByLocale = {
     collectionIntro: "Step inside our little corner of Salalah. Discover expressive lines, considered details and art that feels like you.",
     filterLabel: "Filter the collection",
     filterAll: "All pieces",
-    filterCalligraphy: "Calligraphy",
-    filterFramed: "Framed art",
-    filterObjects: "Art & objects",
+    galleryCategories: {
+      pencil: "Pencil portraits",
+      color: "Color drawings",
+      canvas: "Canvas paintings",
+      calligraphy: "Arabic calligraphy",
+      models: "Mujassam & models",
+      school: "School projects",
+      framed: "Framed art",
+      murals: "Murals & wall art",
+      objects: "Art & objects",
+    },
+    artworkLabel: "Artwork",
     viewPiece: "View piece",
-    galleryNote: "A visual starting point inspired by the shop. Call or visit DESIGN ARTS to see the current collection.",
+    galleryNote: "A selection of original artwork from the DESIGN ARTS archive. Call or visit us to discover the current collection.",
     storyImageAlt: "A small architectural model displayed inside the DESIGN ARTS shop",
     storyImageTag: "A CLOSER LOOK",
     storyEyebrow: "OUR LITTLE CORNER",
@@ -123,11 +133,20 @@ const copyByLocale = {
     collectionIntro: "تفضّلوا إلى ركننا الصغير في صلالة. اكتشفوا خطوطاً معبّرة وتفاصيل مختارة وأعمالاً تشبهكم.",
     filterLabel: "تصفية المجموعة",
     filterAll: "كل الأعمال",
-    filterCalligraphy: "الخط العربي",
-    filterFramed: "فن مؤطّر",
-    filterObjects: "فن وأشياء",
+    galleryCategories: {
+      pencil: "رسومات بورتريه بالقلم",
+      color: "رسومات ملوّنة",
+      canvas: "لوحات قماشية",
+      calligraphy: "الخط العربي",
+      models: "مجسّمات ونماذج",
+      school: "مشاريع مدرسية",
+      framed: "أعمال مؤطّرة",
+      murals: "جداريات وفن الجدران",
+      objects: "فن وأشياء",
+    },
+    artworkLabel: "عمل فني",
     viewPiece: "شاهدوا العمل",
-    galleryNote: "صور استرشادية مستوحاة من أجواء المتجر. اتصلوا أو زوروا DESIGN ARTS للتعرّف على المجموعة الحالية.",
+    galleryNote: "مجموعة مختارة من الأعمال الفنية الأصلية من أرشيف DESIGN ARTS. اتصلوا بنا أو زورونا للتعرّف على الأعمال المتاحة حالياً.",
     storyImageAlt: "مجسّم معماري صغير معروض داخل متجر DESIGN ARTS",
     storyImageTag: "نظرة عن قرب",
     storyEyebrow: "ركننا الصغير",
@@ -172,72 +191,6 @@ const copyByLocale = {
   },
 };
 
-const galleryItems = [
-  {
-    id: 1,
-    category: { en: "Calligraphy", ar: "الخط العربي" },
-    title: { en: "Words with a life of their own", ar: "كلمات تنبض بالحياة" },
-    image: shopPhoto,
-    alt: {
-      en: "The DESIGN ARTS storefront, with its Arabic and English calligraphy sign",
-      ar: "واجهة DESIGN ARTS مع لافتة الخط العربي والإنجليزي",
-    },
-    shape: "tall",
-    year: { en: "SALALAH · 2024", ar: "صلالة · 2024" },
-  },
-  {
-    id: 2,
-    category: { en: "Art & objects", ar: "فن وأشياء" },
-    title: { en: "A study in form", ar: "تأمل في التكوين" },
-    image: modelPhoto,
-    alt: {
-      en: "An architectural model displayed inside the DESIGN ARTS shop",
-      ar: "مجسّم معماري معروض داخل متجر DESIGN ARTS",
-    },
-    shape: "wide",
-    year: { en: "INSIDE THE SHOP", ar: "داخل المتجر" },
-  },
-  {
-    id: 3,
-    category: { en: "Framed art", ar: "فن مؤطّر" },
-    title: { en: "Stories, held in a frame", ar: "حكايات في إطار" },
-    image:
-      "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=1100&q=85",
-    alt: {
-      en: "A classic portrait painting in a gallery",
-      ar: "لوحة بورتريه كلاسيكية في معرض فني",
-    },
-    shape: "square",
-    year: { en: "ART FOR EVERY DAY", ar: "فن لكل يوم" },
-  },
-  {
-    id: 4,
-    category: { en: "Art & objects", ar: "فن وأشياء" },
-    title: { en: "Color, texture, feeling", ar: "لون وملمس وإحساس" },
-    image:
-      "https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=1100&q=85",
-    alt: {
-      en: "Vibrant abstract artwork on a gallery wall",
-      ar: "عمل فني تجريدي بألوان زاهية على جدار معرض",
-    },
-    shape: "tall",
-    year: { en: "A CLOSER LOOK", ar: "نظرة عن قرب" },
-  },
-  {
-    id: 5,
-    category: { en: "Calligraphy", ar: "الخط العربي" },
-    title: { en: "The beauty of the written line", ar: "جمال الخطوط المكتوبة" },
-    image:
-      "https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=1100&q=85",
-    alt: {
-      en: "Expressive contemporary painting with flowing lines",
-      ar: "لوحة معاصرة بخطوط انسيابية تعبّر عن الإحساس",
-    },
-    shape: "wide",
-    year: { en: "MADE TO BE LIVED WITH", ar: "تفاصيل تعيش معكم" },
-  },
-];
-
 function ArrowIcon({ diagonal = false }) {
   return (
     <svg
@@ -276,18 +229,24 @@ function App({ locale }) {
   const [cursor, setCursor] = useState({ x: -200, y: -200 });
   const heroImageRef = useRef(null);
 
-  const localizedItems = galleryItems.map((item) => ({
+  const localizedItems = portfolio.map((item) => ({
     ...item,
-    category: item.category[isArabic ? "ar" : "en"],
-    title: item.title[isArabic ? "ar" : "en"],
-    alt: item.alt[isArabic ? "ar" : "en"],
-    year: item.year[isArabic ? "ar" : "en"],
+    category: copy.galleryCategories[item.category],
+    title: `${copy.artworkLabel} ${item.id}`,
+    alt: isArabic
+      ? `${copy.galleryCategories[item.category]} من مجموعة DESIGN ARTS، العمل رقم ${item.id}.`
+      : `${copy.galleryCategories[item.category]} from the DESIGN ARTS collection, artwork ${item.id}.`,
   }));
-  const filters = [copy.filterAll, copy.filterCalligraphy, copy.filterFramed, copy.filterObjects];
-  const visibleItems =
-    activeFilter === copy.filterAll
-      ? localizedItems
-      : localizedItems.filter((item) => item.category === activeFilter);
+  const filters = [copy.filterAll, ...Object.values(copy.galleryCategories)];
+  const galleryGroups = Object.entries(copy.galleryCategories)
+    .filter(([, category]) => activeFilter === copy.filterAll || category === activeFilter)
+    .map(([categoryId, title]) => ({
+      categoryId,
+      title,
+      items: localizedItems.filter((item) => item.category === title),
+    }))
+    .filter((group) => group.items.length > 0);
+  const visibleItems = galleryGroups.flatMap((group) => group.items);
 
   useEffect(() => {
     document.documentElement.lang = isArabic ? "ar-OM" : "en-OM";
@@ -472,31 +431,40 @@ function App({ locale }) {
                 {filter}
               </button>
             ))}
-            <span className="filter-row__count">{visibleItems.length.toString().padStart(2, "0")} / 05</span>
+            <span className="filter-row__count">
+              {visibleItems.length.toString().padStart(3, "0")} / {portfolio.length.toString().padStart(3, "0")}
+            </span>
           </div>
 
-          <div className="gallery-grid">
-            {visibleItems.map((item, index) => (
-              <button
-                className={`gallery-card gallery-card--${item.shape} reveal`}
-                key={item.id}
-                style={{ "--reveal-delay": `${Math.min(index * 70, 280)}ms` }}
-                onClick={() => setSelectedItem(item)}
-                aria-label={`${copy.viewPiece}: ${item.title}`}
-              >
-                <span className="gallery-card__image-wrap">
-                  <img src={item.image} alt={item.alt} loading="lazy" />
-                  <span className="gallery-card__overlay" />
-                  <span className="gallery-card__view">{copy.viewPiece} <ArrowIcon diagonal /></span>
-                </span>
-                <span className="gallery-card__meta">
-                  <span className="gallery-card__category">{item.category}</span>
-                  <span className="gallery-card__title">{item.title}</span>
-                  <span className="gallery-card__year">{item.year}</span>
-                </span>
-              </button>
-            ))}
-          </div>
+          {galleryGroups.map((group) => (
+            <section className="gallery-group" key={group.categoryId} aria-label={group.title}>
+              <div className="gallery-group__heading">
+                <h3>{group.title}</h3>
+                <span>{group.items.length.toString().padStart(2, "0")}</span>
+              </div>
+              <div className="gallery-grid">
+                {group.items.map((item, index) => (
+                  <button
+                    className="gallery-card reveal"
+                    key={item.id}
+                    style={{ "--reveal-delay": `${Math.min(index * 35, 210)}ms` }}
+                    onClick={() => setSelectedItem(item)}
+                    aria-label={`${copy.viewPiece}: ${item.title}`}
+                  >
+                    <span className="gallery-card__image-wrap">
+                      <img src={item.image} alt={item.alt} loading="lazy" decoding="async" />
+                      <span className="gallery-card__overlay" />
+                      <span className="gallery-card__view">{copy.viewPiece} <ArrowIcon diagonal /></span>
+                    </span>
+                    <span className="gallery-card__meta">
+                      <span className="gallery-card__category">{item.category}</span>
+                      <span className="gallery-card__title">{item.title}</span>
+                    </span>
+                  </button>
+                ))}
+              </div>
+            </section>
+          ))}
           <p className="gallery-note reveal">
             {copy.galleryNote}
           </p>

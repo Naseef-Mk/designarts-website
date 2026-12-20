@@ -1,0 +1,1117 @@
+[
+  {
+    "id": "001",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-001.webp"
+  },
+  {
+    "id": "002",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-002.webp"
+  },
+  {
+    "id": "003",
+    "category": "canvas",
+    "image": "/gallery/canvas/artwork-003.webp"
+  },
+  {
+    "id": "004",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-004.webp"
+  },
+  {
+    "id": "005",
+    "category": "framed",
+    "image": "/gallery/framed/artwork-005.webp"
+  },
+  {
+    "id": "007",
+    "category": "color",
+    "image": "/gallery/color/artwork-007.webp"
+  },
+  {
+    "id": "008",
+    "category": "objects",
+    "image": "/gallery/objects/artwork-008.webp"
+  },
+  {
+    "id": "009",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-009.webp"
+  },
+  {
+    "id": "011",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-011.webp"
+  },
+  {
+    "id": "012",
+    "category": "objects",
+    "image": "/gallery/objects/artwork-012.webp"
+  },
+  {
+    "id": "014",
+    "category": "color",
+    "image": "/gallery/color/artwork-014.webp"
+  },
+  {
+    "id": "017",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-017.webp"
+  },
+  {
+    "id": "024",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-024.webp"
+  },
+  {
+    "id": "025",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-025.webp"
+  },
+  {
+    "id": "026",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-026.webp"
+  },
+  {
+    "id": "027",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-027.webp"
+  },
+  {
+    "id": "031",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-031.webp"
+  },
+  {
+    "id": "032",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-032.webp"
+  },
+  {
+    "id": "033",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-033.webp"
+  },
+  {
+    "id": "034",
+    "category": "color",
+    "image": "/gallery/color/artwork-034.webp"
+  },
+  {
+    "id": "035",
+    "category": "canvas",
+    "image": "/gallery/canvas/artwork-035.webp"
+  },
+  {
+    "id": "036",
+    "category": "models",
+    "image": "/gallery/models/artwork-036.webp"
+  },
+  {
+    "id": "037",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-037.webp"
+  },
+  {
+    "id": "038",
+    "category": "color",
+    "image": "/gallery/color/artwork-038.webp"
+  },
+  {
+    "id": "043",
+    "category": "calligraphy",
+    "image": "/gallery/calligraphy/artwork-043.webp"
+  },
+  {
+    "id": "045",
+    "category": "models",
+    "image": "/gallery/models/artwork-045.webp"
+  },
+  {
+    "id": "047",
+    "category": "color",
+    "image": "/gallery/color/artwork-047.webp"
+  },
+  {
+    "id": "050",
+    "category": "color",
+    "image": "/gallery/color/artwork-050.webp"
+  },
+  {
+    "id": "053",
+    "category": "models",
+    "image": "/gallery/models/artwork-053.webp"
+  },
+  {
+    "id": "055",
+    "category": "models",
+    "image": "/gallery/models/artwork-055.webp"
+  },
+  {
+    "id": "059",
+    "category": "canvas",
+    "image": "/gallery/canvas/artwork-059.webp"
+  },
+  {
+    "id": "060",
+    "category": "models",
+    "image": "/gallery/models/artwork-060.webp"
+  },
+  {
+    "id": "062",
+    "category": "school",
+    "image": "/gallery/school/artwork-062.webp"
+  },
+  {
+    "id": "064",
+    "category": "school",
+    "image": "/gallery/school/artwork-064.webp"
+  },
+  {
+    "id": "065",
+    "category": "school",
+    "image": "/gallery/school/artwork-065.webp"
+  },
+  {
+    "id": "067",
+    "category": "canvas",
+    "image": "/gallery/canvas/artwork-067.webp"
+  },
+  {
+    "id": "068",
+    "category": "canvas",
+    "image": "/gallery/canvas/artwork-068.webp"
+  },
+  {
+    "id": "069",
+    "category": "canvas",
+    "image": "/gallery/canvas/artwork-069.webp"
+  },
+  {
+    "id": "070",
+    "category": "models",
+    "image": "/gallery/models/artwork-070.webp"
+  },
+  {
+    "id": "071",
+    "category": "models",
+    "image": "/gallery/models/artwork-071.webp"
+  },
+  {
+    "id": "072",
+    "category": "canvas",
+    "image": "/gallery/canvas/artwork-072.webp"
+  },
+  {
+    "id": "074",
+    "category": "canvas",
+    "image": "/gallery/canvas/artwork-074.webp"
+  },
+  {
+    "id": "076",
+    "category": "canvas",
+    "image": "/gallery/canvas/artwork-076.webp"
+  },
+  {
+    "id": "079",
+    "category": "models",
+    "image": "/gallery/models/artwork-079.webp"
+  },
+  {
+    "id": "080",
+    "category": "models",
+    "image": "/gallery/models/artwork-080.webp"
+  },
+  {
+    "id": "083",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-083.webp"
+  },
+  {
+    "id": "085",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-085.webp"
+  },
+  {
+    "id": "086",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-086.webp"
+  },
+  {
+    "id": "087",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-087.webp"
+  },
+  {
+    "id": "090",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-090.webp"
+  },
+  {
+    "id": "093",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-093.webp"
+  },
+  {
+    "id": "096",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-096.webp"
+  },
+  {
+    "id": "097",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-097.webp"
+  },
+  {
+    "id": "099",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-099.webp"
+  },
+  {
+    "id": "102",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-102.webp"
+  },
+  {
+    "id": "109",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-109.webp"
+  },
+  {
+    "id": "113",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-113.webp"
+  },
+  {
+    "id": "114",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-114.webp"
+  },
+  {
+    "id": "117",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-117.webp"
+  },
+  {
+    "id": "119",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-119.webp"
+  },
+  {
+    "id": "122",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-122.webp"
+  },
+  {
+    "id": "123",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-123.webp"
+  },
+  {
+    "id": "124",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-124.webp"
+  },
+  {
+    "id": "125",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-125.webp"
+  },
+  {
+    "id": "126",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-126.webp"
+  },
+  {
+    "id": "127",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-127.webp"
+  },
+  {
+    "id": "128",
+    "category": "objects",
+    "image": "/gallery/objects/artwork-128.webp"
+  },
+  {
+    "id": "129",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-129.webp"
+  },
+  {
+    "id": "130",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-130.webp"
+  },
+  {
+    "id": "131",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-131.webp"
+  },
+  {
+    "id": "132",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-132.webp"
+  },
+  {
+    "id": "133",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-133.webp"
+  },
+  {
+    "id": "134",
+    "category": "framed",
+    "image": "/gallery/framed/artwork-134.webp"
+  },
+  {
+    "id": "136",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-136.webp"
+  },
+  {
+    "id": "138",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-138.webp"
+  },
+  {
+    "id": "139",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-139.webp"
+  },
+  {
+    "id": "141",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-141.webp"
+  },
+  {
+    "id": "143",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-143.webp"
+  },
+  {
+    "id": "144",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-144.webp"
+  },
+  {
+    "id": "145",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-145.webp"
+  },
+  {
+    "id": "146",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-146.webp"
+  },
+  {
+    "id": "147",
+    "category": "color",
+    "image": "/gallery/color/artwork-147.webp"
+  },
+  {
+    "id": "148",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-148.webp"
+  },
+  {
+    "id": "149",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-149.webp"
+  },
+  {
+    "id": "150",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-150.webp"
+  },
+  {
+    "id": "151",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-151.webp"
+  },
+  {
+    "id": "152",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-152.webp"
+  },
+  {
+    "id": "153",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-153.webp"
+  },
+  {
+    "id": "154",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-154.webp"
+  },
+  {
+    "id": "155",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-155.webp"
+  },
+  {
+    "id": "156",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-156.webp"
+  },
+  {
+    "id": "157",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-157.webp"
+  },
+  {
+    "id": "158",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-158.webp"
+  },
+  {
+    "id": "159",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-159.webp"
+  },
+  {
+    "id": "160",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-160.webp"
+  },
+  {
+    "id": "161",
+    "category": "calligraphy",
+    "image": "/gallery/calligraphy/artwork-161.webp"
+  },
+  {
+    "id": "162",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-162.webp"
+  },
+  {
+    "id": "163",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-163.webp"
+  },
+  {
+    "id": "164",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-164.webp"
+  },
+  {
+    "id": "166",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-166.webp"
+  },
+  {
+    "id": "167",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-167.webp"
+  },
+  {
+    "id": "168",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-168.webp"
+  },
+  {
+    "id": "169",
+    "category": "models",
+    "image": "/gallery/models/artwork-169.webp"
+  },
+  {
+    "id": "170",
+    "category": "models",
+    "image": "/gallery/models/artwork-170.webp"
+  },
+  {
+    "id": "171",
+    "category": "models",
+    "image": "/gallery/models/artwork-171.webp"
+  },
+  {
+    "id": "172",
+    "category": "calligraphy",
+    "image": "/gallery/calligraphy/artwork-172.webp"
+  },
+  {
+    "id": "173",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-173.webp"
+  },
+  {
+    "id": "174",
+    "category": "calligraphy",
+    "image": "/gallery/calligraphy/artwork-174.webp"
+  },
+  {
+    "id": "175",
+    "category": "models",
+    "image": "/gallery/models/artwork-175.webp"
+  },
+  {
+    "id": "176",
+    "category": "calligraphy",
+    "image": "/gallery/calligraphy/artwork-176.webp"
+  },
+  {
+    "id": "177",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-177.webp"
+  },
+  {
+    "id": "179",
+    "category": "canvas",
+    "image": "/gallery/canvas/artwork-179.webp"
+  },
+  {
+    "id": "185",
+    "category": "objects",
+    "image": "/gallery/objects/artwork-185.webp"
+  },
+  {
+    "id": "186",
+    "category": "models",
+    "image": "/gallery/models/artwork-186.webp"
+  },
+  {
+    "id": "189",
+    "category": "canvas",
+    "image": "/gallery/canvas/artwork-189.webp"
+  },
+  {
+    "id": "191",
+    "category": "canvas",
+    "image": "/gallery/canvas/artwork-191.webp"
+  },
+  {
+    "id": "192",
+    "category": "canvas",
+    "image": "/gallery/canvas/artwork-192.webp"
+  },
+  {
+    "id": "193",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-193.webp"
+  },
+  {
+    "id": "194",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-194.webp"
+  },
+  {
+    "id": "195",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-195.webp"
+  },
+  {
+    "id": "196",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-196.webp"
+  },
+  {
+    "id": "197",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-197.webp"
+  },
+  {
+    "id": "198",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-198.webp"
+  },
+  {
+    "id": "199",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-199.webp"
+  },
+  {
+    "id": "200",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-200.webp"
+  },
+  {
+    "id": "201",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-201.webp"
+  },
+  {
+    "id": "202",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-202.webp"
+  },
+  {
+    "id": "203",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-203.webp"
+  },
+  {
+    "id": "204",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-204.webp"
+  },
+  {
+    "id": "205",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-205.webp"
+  },
+  {
+    "id": "206",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-206.webp"
+  },
+  {
+    "id": "208",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-208.webp"
+  },
+  {
+    "id": "209",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-209.webp"
+  },
+  {
+    "id": "210",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-210.webp"
+  },
+  {
+    "id": "211",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-211.webp"
+  },
+  {
+    "id": "212",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-212.webp"
+  },
+  {
+    "id": "214",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-214.webp"
+  },
+  {
+    "id": "215",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-215.webp"
+  },
+  {
+    "id": "216",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-216.webp"
+  },
+  {
+    "id": "217",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-217.webp"
+  },
+  {
+    "id": "218",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-218.webp"
+  },
+  {
+    "id": "219",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-219.webp"
+  },
+  {
+    "id": "220",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-220.webp"
+  },
+  {
+    "id": "221",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-221.webp"
+  },
+  {
+    "id": "222",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-222.webp"
+  },
+  {
+    "id": "223",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-223.webp"
+  },
+  {
+    "id": "224",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-224.webp"
+  },
+  {
+    "id": "225",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-225.webp"
+  },
+  {
+    "id": "226",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-226.webp"
+  },
+  {
+    "id": "227",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-227.webp"
+  },
+  {
+    "id": "228",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-228.webp"
+  },
+  {
+    "id": "229",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-229.webp"
+  },
+  {
+    "id": "230",
+    "category": "calligraphy",
+    "image": "/gallery/calligraphy/artwork-230.webp"
+  },
+  {
+    "id": "232",
+    "category": "calligraphy",
+    "image": "/gallery/calligraphy/artwork-232.webp"
+  },
+  {
+    "id": "234",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-234.webp"
+  },
+  {
+    "id": "235",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-235.webp"
+  },
+  {
+    "id": "236",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-236.webp"
+  },
+  {
+    "id": "237",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-237.webp"
+  },
+  {
+    "id": "238",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-238.webp"
+  },
+  {
+    "id": "239",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-239.webp"
+  },
+  {
+    "id": "240",
+    "category": "calligraphy",
+    "image": "/gallery/calligraphy/artwork-240.webp"
+  },
+  {
+    "id": "241",
+    "category": "calligraphy",
+    "image": "/gallery/calligraphy/artwork-241.webp"
+  },
+  {
+    "id": "242",
+    "category": "color",
+    "image": "/gallery/color/artwork-242.webp"
+  },
+  {
+    "id": "243",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-243.webp"
+  },
+  {
+    "id": "244",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-244.webp"
+  },
+  {
+    "id": "245",
+    "category": "framed",
+    "image": "/gallery/framed/artwork-245.webp"
+  },
+  {
+    "id": "246",
+    "category": "framed",
+    "image": "/gallery/framed/artwork-246.webp"
+  },
+  {
+    "id": "248",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-248.webp"
+  },
+  {
+    "id": "249",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-249.webp"
+  },
+  {
+    "id": "250",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-250.webp"
+  },
+  {
+    "id": "251",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-251.webp"
+  },
+  {
+    "id": "252",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-252.webp"
+  },
+  {
+    "id": "253",
+    "category": "school",
+    "image": "/gallery/school/artwork-253.webp"
+  },
+  {
+    "id": "254",
+    "category": "school",
+    "image": "/gallery/school/artwork-254.webp"
+  },
+  {
+    "id": "255",
+    "category": "school",
+    "image": "/gallery/school/artwork-255.webp"
+  },
+  {
+    "id": "256",
+    "category": "school",
+    "image": "/gallery/school/artwork-256.webp"
+  },
+  {
+    "id": "257",
+    "category": "school",
+    "image": "/gallery/school/artwork-257.webp"
+  },
+  {
+    "id": "258",
+    "category": "school",
+    "image": "/gallery/school/artwork-258.webp"
+  },
+  {
+    "id": "259",
+    "category": "school",
+    "image": "/gallery/school/artwork-259.webp"
+  },
+  {
+    "id": "260",
+    "category": "school",
+    "image": "/gallery/school/artwork-260.webp"
+  },
+  {
+    "id": "261",
+    "category": "school",
+    "image": "/gallery/school/artwork-261.webp"
+  },
+  {
+    "id": "262",
+    "category": "school",
+    "image": "/gallery/school/artwork-262.webp"
+  },
+  {
+    "id": "263",
+    "category": "school",
+    "image": "/gallery/school/artwork-263.webp"
+  },
+  {
+    "id": "264",
+    "category": "school",
+    "image": "/gallery/school/artwork-264.webp"
+  },
+  {
+    "id": "265",
+    "category": "school",
+    "image": "/gallery/school/artwork-265.webp"
+  },
+  {
+    "id": "266",
+    "category": "models",
+    "image": "/gallery/models/artwork-266.webp"
+  },
+  {
+    "id": "267",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-267.webp"
+  },
+  {
+    "id": "268",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-268.webp"
+  },
+  {
+    "id": "269",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-269.webp"
+  },
+  {
+    "id": "270",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-270.webp"
+  },
+  {
+    "id": "271",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-271.webp"
+  },
+  {
+    "id": "272",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-272.webp"
+  },
+  {
+    "id": "273",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-273.webp"
+  },
+  {
+    "id": "274",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-274.webp"
+  },
+  {
+    "id": "275",
+    "category": "color",
+    "image": "/gallery/color/artwork-275.webp"
+  },
+  {
+    "id": "276",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-276.webp"
+  },
+  {
+    "id": "277",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-277.webp"
+  },
+  {
+    "id": "278",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-278.webp"
+  },
+  {
+    "id": "279",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-279.webp"
+  },
+  {
+    "id": "289",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-289.webp"
+  },
+  {
+    "id": "292",
+    "category": "framed",
+    "image": "/gallery/framed/artwork-292.webp"
+  },
+  {
+    "id": "295",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-295.webp"
+  },
+  {
+    "id": "297",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-297.webp"
+  },
+  {
+    "id": "299",
+    "category": "framed",
+    "image": "/gallery/framed/artwork-299.webp"
+  },
+  {
+    "id": "300",
+    "category": "color",
+    "image": "/gallery/color/artwork-300.webp"
+  },
+  {
+    "id": "302",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-302.webp"
+  },
+  {
+    "id": "303",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-303.webp"
+  },
+  {
+    "id": "304",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-304.webp"
+  },
+  {
+    "id": "305",
+    "category": "canvas",
+    "image": "/gallery/canvas/artwork-305.webp"
+  },
+  {
+    "id": "306",
+    "category": "canvas",
+    "image": "/gallery/canvas/artwork-306.webp"
+  },
+  {
+    "id": "307",
+    "category": "canvas",
+    "image": "/gallery/canvas/artwork-307.webp"
+  },
+  {
+    "id": "308",
+    "category": "canvas",
+    "image": "/gallery/canvas/artwork-308.webp"
+  },
+  {
+    "id": "310",
+    "category": "models",
+    "image": "/gallery/models/artwork-310.webp"
+  },
+  {
+    "id": "311",
+    "category": "color",
+    "image": "/gallery/color/artwork-311.webp"
+  },
+  {
+    "id": "313",
+    "category": "murals",
+    "image": "/gallery/murals/artwork-313.webp"
+  },
+  {
+    "id": "314",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-314.webp"
+  },
+  {
+    "id": "316",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-316.webp"
+  },
+  {
+    "id": "317",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-317.webp"
+  },
+  {
+    "id": "318",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-318.webp"
+  },
+  {
+    "id": "320",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-320.webp"
+  },
+  {
+    "id": "321",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-321.webp"
+  },
+  {
+    "id": "322",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-322.webp"
+  },
+  {
+    "id": "323",
+    "category": "pencil",
+    "image": "/gallery/pencil/artwork-323.webp"
+  }
+]
